@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dede Qorqud: The Broken Chord — SadPocket Games</title>
+  <meta name="description" content="A dark fantasy Oghuz mythology RPG where you wield Dede Qorqud's sacred kopuz, command steppe companions, forge ancient relics, and battle otherworldly invaders across branching chapters in 4 languages." />
+  <style>
+    :root {
+      --bg: #0c0a09;
+      --panel: #171311;
+      --card: #1f1a16;
+      --border: #3d3124;
+      --gold: #d4af37;
+      --gold-light: #f3d77a;
+      --text: #f5f0e6;
+      --muted: #b8aa99;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      background: radial-gradient(circle at top, #1f1610 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+      flex: 1;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      background: rgba(212, 175, 55, 0.1);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .hero {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.85rem, 4vw, 2.75rem);
+      color: var(--gold-light);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.15s ease, filter 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    .btn-primary {
+      background: linear-gradient(135deg, #c79a2b, #f3d77a);
+      color: #120d08;
+    }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--gold-light);
+      border: 1px solid var(--border);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      font-family: Georgia, serif;
+      font-size: 1.05rem;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .contact-box {
+      margin-top: 24px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a {
+      color: var(--gold-light);
+      text-decoration: none;
+      margin: 0 8px;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="badge">SadPocket Games • Official Developer Page</div>
+      <h1>Dede Qorqud: The Broken Chord</h1>
+      <p class="subtitle">
+        A dark fantasy Oghuz mythology RPG where you wield Dede Qorqud's sacred kopuz, command steppe companions, forge ancient relics, and battle otherworldly invaders across branching chapters in 4 languages (Azerbaijani, Turkish, Ukrainian, and English).
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.oghuzmyths.thebrokenchord" target="_blank" rel="noopener noreferrer">
+          Get it on Google Play
+        </a>
+        <a class="btn btn-secondary" href="./privacy-policy.html">
+          Privacy Policy
+        </a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Game Highlights">
+      <article class="card">
+        <h2>Sacred Kopuz Combat</h2>
+        <p>Master tactical stances, Chord Momentum, and the 3 sacred kopuz strings alongside heroic companions Bamsi Beyrek, Lady Burla, and Salur Kazan.</p>
+      </article>
+      <article class="card">
+        <h2>Branching Steppe Saga</h2>
+        <p>Shape your Töre honor across 30+ story encounters, forge Mythic relics at camp, and unlock multiple endings plus Endless Steppe Arena waves.</p>
+      </article>
+      <article class="card">
+        <h2>4-Language &amp; Offline Play</h2>
+        <p>Fully localized in Azerbaijani, Turkish, Ukrainian, and English with offline-ready saves, Codex bestiary tracking, and Google Play Games achievements.</p>
+      </article>
+    </section>
+
+    <section class="contact-box">
+      <div>
+        <strong style="color: var(--gold-light);">Developer Support &amp; Inquiries</strong>
+        <p style="color: var(--muted); font-size: 0.9rem;">Package ID: <code>com.oghuzmyths.thebrokenchord</code></p>
+      </div>
+      <div>
+        <a href="mailto:sadpocketgames@gmail.com">sadpocketgames@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 SadPocket Games</span>
+    <span>•</span>
+    <a href="./privacy-policy.html">Privacy Policy</a>
+    <span>•</span>
+    <a href="./app-ads.txt">app-ads.txt</a>
+    <span>•</span>
+    <a href="mailto:sadpocketgames@gmail.com">Contact</a>
+  </footer>
+</body>
+</html>
